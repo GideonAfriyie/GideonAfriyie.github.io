@@ -16,7 +16,7 @@ The work combines GIS data preparation, digital terrain modeling, and 3D printin
 
 ## Approved Design and Production
 
-I revised the terrain to show the surrounding ridges and valley more clearly, reduced the mountain heights, and removed the roads. The model keeps the waterways, Appalachian Trail, and boundary features, with a flat border for holding. This version will be used to produce the classroom models, which will be painted afterward
+I revised the terrain to show the surrounding ridges and valley more clearly, reduced the mountain heights, and removed the roads. The model keeps the waterways, Appalachian Trail, and boundary features, with a flat border for holding. After testing 3 prototypes and refining the design, I produced 11 models for classroom use. Painting is planned next
 
 <div class="row">
   <div class="col-sm-10 mx-auto mt-3">
