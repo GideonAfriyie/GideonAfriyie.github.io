@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: 'Mathematics Undergraduate | Gettysburg College 
+subtitle: 'Mathematics Undergraduate | Gettysburg College'
 
 profile:
   align:
