@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: 'Mathematics Undergraduate | Gettysburg College | <a href="/assets/pdf/Afriyie_Resume.pdf" target="_blank">Resume</a>'
+subtitle: 'Mathematics Undergraduate | Gettysburg College 
 
 profile:
   align:
